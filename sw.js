@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cabala-cache-v3';
+const CACHE_NAME = 'cabala-cache-v4';
 
 const urlsToCache = [
   './',

@@ -2003,7 +2003,7 @@ if(document.getElementById("in-ciudad-nac")) document.getElementById("in-ciudad-
                 document.getElementById("integration-val").innerText = window.desvD.toFixed(3);
 
                 let markdownSefirot = `\n**TABLA 2: ESTADO DE CARGA DE LAS SEFIROT (Cálculo Dinámico)**\n`;
-                markdownSefirot += `> **ATENCIÓN IA:** El diagnóstico clínico ya está calculado milimétricamente por el motor local usando la media específica del sujeto y su desviación estándar en una escala de 5 niveles. Asume la columna 'Diagnóstico Clínico' como verdad absoluta inamovible para tu interpretación psicológica.\n\n`;
+                markdownSefirot += `> **ATENCIÓN IA:** El diagnóstico clínico ya está calculado por el motor local aplicando estrictamente el Método Villarrubia Dinámico. El Promedio General del Árbol es **${window.mediaX.toFixed(3)}** y la Desviación Media es **${window.desvD.toFixed(3)}**. Asume la columna 'Diagnóstico Clínico' como verdad absoluta inamovible (Fuerte, Débil, Equilibrio o Receptividad-pasiva moderada) para tu interpretación psicológica holística.\n\n`;
                 markdownSefirot += `| Sefirá | Líneas Reales/Base | Ratio del Sujeto | Diagnóstico Clínico |\n| :--- | :--- | :--- | :--- |\n`;
                 for (let i = 1; i <= 10; i++) {
                     let ratio = ratios[i] || 0; 
@@ -2256,8 +2256,7 @@ if(document.getElementById("in-ciudad-nac")) document.getElementById("in-ciudad-
 								 { data.historial.add(num); 
     							 estilo = esOculto ? 
 								 "b10_ocu" : "b10_vis"; descTxt 
-								 = esOculto ? `Línea de cruces 
-								 (${bloqueStr} Oculto)` : `Línea discontinua (${bloqueStr})`; }
+								 = esOculto ? `Línea de cruces (${bloqueStr} Oculto)` : `Línea discontinua (${bloqueStr})`; }
                                 else if (currentType === "b11") { data.historial.add(num); estilo = esOculto ? "b11_ocu" : "b11_vis"; descTxt = esOculto ? `Línea de cruces y puntos (${bloqueStr} Oculto)` : `Línea de rayas y puntos (${bloqueStr})`; } 
                                 else if (currentType === "b12") { data.historial.add(num); estilo = "b12"; descTxt = `Línea de puntos (${bloqueStr})`; } 
                                 else if (currentType === "b13") { data.historial.add(num); estilo = "b13"; descTxt = `Línea de cuadrados (${bloqueStr})`; } 
